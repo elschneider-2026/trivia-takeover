@@ -1,3 +1,21 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;font:16px system-ui,Arial,sans-serif;color:#f7faff;background:radial-gradient(ellipse at top,#355c98 0%,#101d43 68%,#0b1230)}main{max-width:900px;margin:auto;padding:24px 16px;text-align:center}header{padding:16px 0}h1{font-size:clamp(2.1rem,6vw,4rem);color:#ffe084;margin:8px 0;text-shadow:0 4px 22px #0007}.eyebrow{letter-spacing:.17em;font-weight:800;color:#d4e6ff}h2{font-size:clamp(1.3rem,3.4vw,2rem)}.card{background:#ffffff17;border:1px solid #ffffff35;border-radius:22px;padding:22px;margin:16px 0;box-shadow:0 12px 35px #0002}.hidden{display:none!important}button{font:700 16px system-ui;cursor:pointer;border:0;border-radius:12px;background:#ffd36d;color:#18284a;padding:13px 18px;margin:7px;min-height:44px}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}.subtle{background:#e3edff}.muted,footer{color:#d5e3fb;font-size:13px}label{display:inline-flex;flex-direction:column;text-align:left;gap:6px;margin:7px;font-size:14px}input{padding:12px;border-radius:10px;border:2px solid #b9d1ff;font-size:16px;width:210px;max-width:100%}.badges{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.badges span{background:#ffffff24;padding:8px 14px;border-radius:30px}.clock{font-size:3.8rem;font-weight:900;color:#ffd36d;margin-top:15px}#choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}#choices button{text-align:left;background:#edf3ff;margin:0;min-height:72px}#choices button.chosen{background:#a6c7ff}#choices button.correct{background:#91efbb}#choices button.incorrect{background:#ffb1b1}.rank{background:#ffffff25;border-radius:14px;padding:13px;margin:10px auto;max-width:430px;font-size:20px}.trophy{font-size:75px;animation:float 1.4s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-12px)}}#message{color:#ffe084;font-weight:700;overflow-wrap:anywhere}#invite{overflow-wrap:anywhere}footer{margin-top:12px}@media(max-width:470px){#choices{grid-template-columns:1fr}.card{padding:15px}}
 /* Center player fields and put the join button on its own row. */
 #entry .join-fields{display:flex;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:10px}#entry .join-actions{display:flex;justify-content:center;align-items:center;margin-top:12px}#entry .join-actions button{display:block;margin:0 auto}#entry .join-fields label{margin:5px;text-align:left}
+
+/* Host-only setup, kept separate from player controls. */
+.host-setup{border-top:1px solid #ffffff40;margin-top:20px;padding-top:12px;text-align:left}
+.host-setup h3,.host-setup>p{text-align:center}
+.mode-label{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;margin:10px auto 20px}
+.mode-label select{font:inherit;max-width:100%;padding:11px;border-radius:10px;color:#192849;background:#fff}
+#bankSetup{text-align:center}.question-preview{text-align:left;max-height:290px;overflow:auto;padding-left:30px}
+.question-preview li{padding:7px 3px;border-bottom:1px solid #ffffff25}
+.custom-toolbar{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:12px 0}
+.custom-question{border:1px solid #ffffff55;border-radius:14px;padding:12px;margin:14px 0;min-width:0}
+.custom-question legend{font-weight:750;color:#ffe084;padding:0 8px}
+.custom-question>label{display:flex;flex-direction:column;margin:8px 0;gap:5px}
+.custom-question input.custom-category,.custom-question textarea,.custom-answer input.custom-option{width:100%;max-width:100%;font:inherit;padding:10px;border:2px solid #b9d1ff;border-radius:9px;color:#17233f;background:#fff}
+.custom-answer{display:flex;align-items:center;gap:10px;margin:8px 0}
+.custom-answer input.custom-option{flex:1;min-width:0}
+.custom-answer label{display:flex;align-items:center;gap:5px;white-space:nowrap;margin:0}
+.custom-answer input[type=radio]{width:auto;accent-color:#ffd36d}
+@media(max-width:470px){.custom-answer{flex-wrap:wrap}.custom-answer label{margin-left:auto}}
